@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Hub & Creative Portfolio</title>
+    <meta name="description" content="Explore my modern, interactive creative portfolio featuring dynamic widgets, premium glassmorphism, and responsive designs.">
+    <!-- Google Fonts: Outfit for Headings, Inter for Body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons for premium visual cues -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Stylesheet connection -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ambient glowing backgrounds -->
+    <div class="glow-blob blob-1"></div>
+    <div class="glow-blob blob-2"></div>
+    <div class="glow-blob blob-3"></div>
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="nav-container container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i data-lucide="sparkles"></i></span>
+                <span class="logo-text">AuraHub</span>
+            </a>
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Showcase</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">
+                    <i data-lucide="moon" class="theme-icon-dark"></i>
+                </button>
+                <a href="#contact" class="btn-primary btn-sm">Get in Touch</a>
+            </div>
+        </div>
+    </header>
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge">
+                        <span class="badge-dot"></span>
+                        <span class="badge-text">Available for Freelance & Collaboration</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Welcome to <span class="gradient-text">My Website</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        This is my first website. <span class="typing-text" id="typed-text"></span>
+                    </p>
+                    <div class="hero-actions">
+                        <button class="btn-primary" onclick="showMessage()">
+                            <i data-lucide="zap"></i>
+                            <span>Click Me</span>
+                        </button>
+                        <a href="#about" class="btn-secondary">
+                            <span>Explore Features</span>
+                            <i data-lucide="arrow-down"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-card glass-card">
+                        <div class="card-header">
+                            <div class="header-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <span class="card-title">interactive_module.js</span>
+                        </div>
+                        <div class="card-body">
+                            <pre><code><span class="keyword">const</span> <span class="variable">website</span> = {
+  status: <span class="string">'active'</span>,
+  design: <span class="string">'premium_glassmorphism'</span>,
+  interactivity: <span class="string">'ultra_responsive'</span>,
+  features: [<span class="string">'dark_mode'</span>, <span class="string">'smooth_scroll'</span>, <span class="string">'animations'</span>]
+};
+<span class="keyword">function</span> <span class="function-name">renderWowFactor</span>() {
+  console.log(<span class="string">'Welcome to AuraHub!'</span>);
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- About / Features Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Key Pillars</span>
+                    <h2 class="section-title">Crafted with Attention to Detail</h2>
+                    <p class="section-desc">We transform standard templates into exceptional digital experiences that captivate users immediately.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon"><i data-lucide="palette"></i></div>
+                        <h3>Aesthetic Design</h3>
+                        <p>Curated HSL color schemes, sleek dark modes, and soft glassmorphic panels engineered for visual comfort.</p>
+                    </div>
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon"><i data-lucide="gauge"></i></div>
+                        <h3>Fluent Performance</h3>
+                        <p>Zero-dependency core ensures blazing fast page speed, fluid transitions, and seamless responsive reflows.</p>
+                    </div>
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon"><i data-lucide="sliders"></i></div>
+                        <h3>Micro-Interactions</h3>
+                        <p>Every hover, click, and scroll triggers subtle, rewarding sensory feedback that breathes life into your screen.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Interactive Showcase / Projects Section -->
+        <section id="projects" class="portfolio-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Interactive Hub</span>
+                    <h2 class="section-title">Dynamic Project Showcase</h2>
+                    <p class="section-desc">Explore projects by category. Filter them dynamically using the interactive buttons below.</p>
+                </div>
+                <!-- Category Filters -->
+                <div class="filter-group">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="design">UI Design</button>
+                    <button class="filter-btn" data-filter="dev">Development</button>
+                    <button class="filter-btn" data-filter="motion">Motion Graphics</button>
+                </div>
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    <div class="project-card glass-card" data-category="design">
+                        <div class="project-img-placeholder design-bg">
+                            <i data-lucide="figma"></i>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-cat">UI Design</span>
+                            <h3>Aether UI Kit</h3>
+                            <p>A comprehensive component library designed with modern glassmorphism principles.</p>
+                            <a href="#" class="project-link">View Project <i data-lucide="arrow-up-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-card glass-card" data-category="dev">
+                        <div class="project-img-placeholder dev-bg">
+                            <i data-lucide="code-2"></i>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-cat">Development</span>
+                            <h3>Quantum Engine</h3>
+                            <p>An offline-first state management system built for high-concurrency web apps.</p>
+                            <a href="#" class="project-link">View Project <i data-lucide="arrow-up-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-card glass-card" data-category="motion">
+                        <div class="project-img-placeholder motion-bg">
+                            <i data-lucide="activity"></i>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-cat">Motion Graphics</span>
+                            <h3>Nebula Transitions</h3>
+                            <p>A set of high-performance WebGL shaders creating canvas-based background effects.</p>
+                            <a href="#" class="project-link">View Project <i data-lucide="arrow-up-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <span class="section-tag">Let's Connect</span>
+                    <h2 class="contact-title">Have a Project in Mind?</h2>
+                    <p class="contact-desc">Let's collaborate on creating something remarkable. Reach out using the form, or follow through social channels.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="item-icon"><i data-lucide="mail"></i></span>
+                            <div>
+                                <h4>Email Me</h4>
+                                <p>hello@aurahub.io</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="item-icon"><i data-lucide="map-pin"></i></span>
+                            <div>
+                                <h4>Location</h4>
+                                <p>San Francisco, CA</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container glass-card">
+                    <form id="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="form-name">Full Name</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="user" class="input-icon"></i>
+                                <input type="text" id="form-name" placeholder="John Doe" required>
+                            </div>
+                            <span class="error-msg" id="name-error">Please enter your name.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">Email Address</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="mail" class="input-icon"></i>
+                                <input type="email" id="form-email" placeholder="john@example.com" required>
+                            </div>
+                            <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Message</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="message-square" class="input-icon textarea-icon"></i>
+                                <textarea id="form-message" rows="4" placeholder="Tell me about your project..." required></textarea>
+                            </div>
+                            <span class="error-msg" id="message-error">Please write a brief message.</span>
+                        </div>
+                        <button type="submit" class="btn-primary w-full">
+                            <i data-lucide="send"></i>
+                            <span>Send Message</span>
+                        </button>
+                    </form>
+                    <div id="form-success" class="form-success-state" style="display: none;">
+                        <div class="success-icon"><i data-lucide="check-circle-2"></i></div>
+                        <h3>Message Sent!</h3>
+                        <p>Thank you for reaching out. I will review your message and get back to you shortly.</p>
+                        <button class="btn-secondary btn-sm" id="reset-form-btn">Send Another Message</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-icon"><i data-lucide="sparkles"></i></span>
+                    <span class="logo-text">AuraHub</span>
+                </a>
+                <p>Elevating first websites into premium interactive hubs.</p>
+            </div>
+            <div class="footer-socials">
+                <a href="#" class="social-link" aria-label="GitHub"><i data-lucide="github"></i></a>
+                <a href="#" class="social-link" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                <a href="#" class="social-link" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AuraHub. All rights reserved. Built with precision.</p>
+        </div>
+    </footer>
+    <!-- Interactive Glassmorphic Modal (Triggered by Click Me) -->
+    <div id="interactive-modal" class="modal-overlay" aria-hidden="true" role="dialog">
+        <div class="modal-card glass-card">
+            <button class="modal-close" aria-label="Close modal" onclick="closeModal()">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal-header">
+                <div class="modal-badge"><i data-lucide="party-popper"></i></div>
+                <h2 id="modal-title">Interactive Console</h2>
+            </div>
+            <div class="modal-body">
+                <p id="modal-intro">Congratulations! You triggered the custom message function. Here is a curated quote for your creative journey:</p>
+                
+                <div class="quote-card" id="quote-container">
+                    <p id="dynamic-quote">"The best way to predict the future is to invent it."</p>
+                    <span id="dynamic-author">— Alan Kay</span>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-secondary" onclick="generateNewQuote()">
+                    <i data-lucide="refresh-cw"></i>
+                    <span>Inspire Me Again</span>
+                </button>
+                <button class="btn-primary" onclick="closeModal()">
+                    <span>Awesome</span>
+                </button>
+            </div>
+        </div>
+    </div>
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+    <!-- Core Application Script -->
+    <script src="script.js"></script>
+</body>
+</html>
